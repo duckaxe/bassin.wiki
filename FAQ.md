@@ -3,7 +3,7 @@ _Valid for Bassin Version 2.x_
 
 ### Any requirements?
 
-Bitcoin Core fully synced and running.
+Bitcoin Node fully synced and running.
 
 
 ### Which Stratum credentials should be used?
