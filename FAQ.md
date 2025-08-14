@@ -1,4 +1,4 @@
-_Valid for Bassin Version 2.x_
+> Valid for Bassin v2
 
 
 ### Any requirements?
@@ -28,9 +28,12 @@ Click the username to toggle its visibility. The setting won't be saved.
 ### Are there any sweets for nerds?
 
 Bassin Dashboard offers a version for terminal enthusiasts:
-1. Login to your umbrelOS
-2. `cd ~/umbrel/app-data/bassin/data/tools`
-3. `node dashboard.cjs`
+* Login to your umbrelOS
+* `cd ~/umbrel/app-data/bassin/data`
+* `mkdir tools`
+* `cd tools`
+* `wget https://gist.githubusercontent.com/duckaxe/c550a8df989d9b4e3e22fa32bb7c7d15/raw/27c73a45ef55936ff56f215e9bf8b92b2824846c/dashboard.cjs`
+* `node dashboard.cjs`
 
 
 ### What settings are set for CKPOOL?
@@ -48,6 +51,11 @@ The installed CKPOOL instance performs all measurements and calculations receive
 ### Hashrate Chart disappears
 
 Although Bassin does not provide a database, live data for the hashrate chart is not stored permanently. Rather, it is only collected and displayed when the browser tab is active. To save memory, the browser stops collecting data as soon as the tab becomes inactive.
+
+
+### Donations
+
+Donations sent to `bc1qvs74ay5q06f60cmthctvzg5kpsjz74qcuf99ln` are welcome and will be used to purchase additional hardware for testing. First, an [Umbrel Home](https://umbrel.com/umbrel-home).
 
 
 ### What does Bassin mean?
