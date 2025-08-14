@@ -1,4 +1,4 @@
-> Valid for Bassin v2
+> Applicable for Bassin v2
 
 
 ### Any requirements?
