@@ -58,7 +58,7 @@ Although Bassin does not provide a database, live data for the hashrate chart is
 The community version is no longer under development. Please get the app from the official Umbrel App Store.
 
 
-### Donations
+### Are donations welcome?
 
 Donations sent to `bc1qvs74ay5q06f60cmthctvzg5kpsjz74qcuf99ln` are welcome and will be used to purchase additional hardware for testing. First, an [Umbrel Home](https://umbrel.com/umbrel-home).
 
