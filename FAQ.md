@@ -38,14 +38,14 @@ Bassin Dashboard offers a version for terminal enthusiasts:
 
 ### What settings are set for CKPOOL?
 
-Bassin uses CKPOOL's default settings (see [CONFIGURATION](https://bitbucket.org/ckolivas/ckpool-solo/src/solobtc/)). Only the `btcsig` and `logdir` values have been adjusted for Bassin. The configuration can be adjusted at any time. The path to the configuration template is as follows: `/data/config/ckpool.conf.template`. Stop the Bassin app before changing the file. 
+Bassin uses CKPOOL's default settings (see [CONFIGURATION](https://bitbucket.org/ckolivas/ckpool-solo/src/solobtc/)). Only the `btcsig` and `logdir` values have been adjusted for Bassin. The configuration can be edited at any time. The path to the configuration template is as follows: `/data/config/ckpool.conf.template`. Stop the Bassin app before changing the file. 
 
 The suggested difficulty can be set directly in your miner's pool settings.
 
 
 ### Data seems to be incorrect
 
-The installed CKPOOL instance performs all measurements and calculations received from your miners. Bassin consumes data from the CKPOOL over API and displays all numbers without any manipulation.
+The installed CKPOOL instance performs all measurements and calculations received from your miner. Bassin consumes data from the CKPOOL over API and displays all numbers without manipulation.
 
 
 ### Hashrate Chart disappears
@@ -55,7 +55,7 @@ Although Bassin does not provide a database, live data for the hashrate chart is
 
 ### What about the community version?
 
-The community version is no longer under development. Please get the app from the official Umbrel App Store.
+The community version is no longer under development. Please get the app from the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
 
 
 ### Are donations welcome?
