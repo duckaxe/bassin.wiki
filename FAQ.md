@@ -20,7 +20,7 @@ Point your miner to:
 Of course. Activate the widget on your umbrelOS dashboard.
 
 
-### Is it possible to hide the username?
+### Is it possible to hide the username (= BTC address)?
 
 Click the username to toggle its visibility. The setting won't be saved.
 
@@ -60,7 +60,7 @@ The community version is no longer under development. Please get the app from th
 
 ### Are donations welcome?
 
-Donations sent to `bc1qvs74ay5q06f60cmthctvzg5kpsjz74qcuf99ln` are welcome and will be used to purchase additional hardware for testing. [Umbrel Home](https://umbrel.com/umbrel-home) and [Start9 Server](https://store.start9.com/). For transparency reasons, no LN/PayNym address is provided here.
+Donations sent to `bc1q8w3sx9zlyytlhrj37h7xhgdzemnw0zj5maway4` are welcome and will be used to purchase additional hardware, such as [Umbrel Home](https://umbrel.com/umbrel-home) and [Start9 Server](https://store.start9.com/), to test and optimize Bassin on these devices.
 
 
 ### What does Bassin mean?
