@@ -11,7 +11,7 @@ Bitcoin Node fully synced and running.
 Point your miner to:
   * Host: `umbrel` or `umbrel.local` or `umbrelIP` _(depends on your network settings)_
   * Port: `3456`
-  * User: `btcaddress.worker`
+  * User: `btcaddress.worker` (~~Taproot~~)
   * Password: `x`
 
 
@@ -60,7 +60,7 @@ The community version is no longer under development. Please get the app from th
 
 ### Are donations welcome?
 
-Donations sent to `bc1q8w3sx9zlyytlhrj37h7xhgdzemnw0zj5maway4` are welcome and will be used to purchase additional hardware, such as [Umbrel Home](https://umbrel.com/umbrel-home) and [Start9 Server](https://store.start9.com/), to test and optimize Bassin on these devices.
+`bc1q8w3sx9zlyytlhrj37h7xhgdzemnw0zj5maway4`
 
 
 ### What does Bassin mean?
