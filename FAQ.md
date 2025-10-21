@@ -60,7 +60,8 @@ The community version is no longer under development. Please get the app from th
 
 ### Are donations welcome?
 
-`bc1q8w3sx9zlyytlhrj37h7xhgdzemnw0zj5maway4`
+* `bc1q8w3sx9zlyytlhrj37h7xhgdzemnw0zj5maway4`
+* [+wonderfulspring37](https://paynym.rs/+wonderfulspring37)
 
 
 ### What does Bassin mean?
