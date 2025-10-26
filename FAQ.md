@@ -22,7 +22,7 @@ Of course. Activate the widget on your umbrelOS dashboard.
 
 ### Is it possible to hide the username (= BTC address)?
 
-Click the username to toggle its visibility. The setting won't be saved.
+You can hide the username and make the workers' table invisible. There are two buttons next to the username that allow you to do this. Your settings will be saved.
 
 
 ### Are there any sweets for nerds?
@@ -70,5 +70,5 @@ The community version is no longer under development. Please get the app from th
 
 
 ### Anything else?
-* Bassin Dashboard updates every 60 seconds. You can see the progress bar above the footer.
+* Bassin Dashboard updates every 60 seconds. You can see the thin progress bar above the footer.
 * CKPOOL provides a log file `/data/www/ckpool.log` with pool data, events and system health.
