@@ -20,9 +20,9 @@ Point your miner to:
 Of course. Activate the widget on your umbrelOS dashboard.
 
 
-### Is it possible to hide the username (= BTC address)?
+### How can I check the Mempool to see if Bassin has found a block?
 
-You can hide the username and make the workers' table invisible. There are two buttons next to the username that allow you to do this. Your settings will be saved.
+Bassin has his own signature `/mined by Bassin/`, which will appear inside the found block.
 
 
 ### Are there any sweets for nerds?
