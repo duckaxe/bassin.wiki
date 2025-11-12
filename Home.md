@@ -1,1 +1,3 @@
-Welcome to the Bassin wiki!
+Welcome to the Bassin Wiki!
+
+* [[FAQ|FAQ]]
