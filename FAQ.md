@@ -27,8 +27,8 @@ Bassin has his own signature `/mined by Bassin/`, which will appear inside the f
 
 ### Are there any sweets for nerds?
 
-Bassin Dashboard offers a version for terminal enthusiasts:
-* Login to your umbrelOS
+Bassin offers a dashboard for terminal enthusiasts:
+* Login to your Umbrel
 * `cd ~/umbrel/app-data/duckaxe-bassin/data`
 * `mkdir tools`
 * `cd tools`
