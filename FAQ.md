@@ -1,6 +1,3 @@
-> Applicable for Bassin v2
-
-
 ### Any requirements?
 
 Bitcoin Node fully synced and running.
@@ -29,7 +26,7 @@ Bassin has his own signature `/mined by Bassin/`, which will appear inside the f
 
 Bassin offers a dashboard for terminal enthusiasts:
 * Login to your Umbrel
-* `cd ~/umbrel/app-data/duckaxe-bassin/data`
+* `cd ~/umbrel/app-data/bassin/data`
 * `mkdir tools`
 * `cd tools`
 * `wget https://gist.githubusercontent.com/duckaxe/c550a8df989d9b4e3e22fa32bb7c7d15/raw/27c73a45ef55936ff56f215e9bf8b92b2824846c/dashboard.cjs`
