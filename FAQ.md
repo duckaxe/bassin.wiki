@@ -50,6 +50,11 @@ The installed ckPool instance performs all measurements and calculations receive
 Although Bassin does not provide a database, live data for the hashrate chart is not stored permanently. Rather, it is only collected and displayed when the browser tab is active. To save memory, the browser stops collecting data as soon as the tab becomes inactive.
 
 
+### What about the community version?
+
+The community version is no longer under development. Please get the app from the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
+
+
 ### Are donations welcome?
 
 * `bc1q8w3sx9zlyytlhrj37h7xhgdzemnw0zj5maway4`
