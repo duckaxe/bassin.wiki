@@ -22,6 +22,11 @@ Of course. Activate the widget on your umbrelOS dashboard.
 Bassin has his own signature `/mined by Bassin/`, which will appear inside the found block.
 
 
+### Is there a notification when a block is found?
+
+The ckPool installed in Bassin does not provide any information on whether a block has been found. Nor does it provide any details on the difficulty of the Bitcoin network. This means that Bassin is unable to determine whether a block has been found. For data protection reasons, the use of external services such as the Mempool API should be avoided.
+
+
 ### Are there any sweets for nerds?
 
 Bassin offers a dashboard for terminal enthusiasts:
@@ -52,7 +57,7 @@ Although Bassin does not provide a database, live data for the hashrate chart is
 
 ### What about the community version?
 
-The community version is no longer under development. Please get the app from the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
+The Umbrel community version is no longer under development. Please get the app from the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
 
 
 ### Are donations welcome?
