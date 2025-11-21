@@ -45,6 +45,14 @@ Bassin uses ckPool's default settings (see [CONFIGURATION](https://bitbucket.org
 The suggested difficulty can be set directly in your miner's pool settings.
 
 
+### Is there a system log?
+
+ckPool provides a log file `/data/www/ckpool.log` with some pool data, events and system health.
+```
+tail -100f ~/umbrel/app-data/bassin/data/www/ckpool.log
+```
+
+
 ### Data seems to be incorrect
 
 The installed ckPool instance performs all measurements and calculations received from your miner. Bassin consumes data from the ckPool over API and displays all numbers without manipulation.
@@ -73,4 +81,3 @@ The Umbrel community version is no longer under development. Please get the app 
 
 ### Anything else?
 * Bassin Dashboard updates every 60 seconds. You can see the thin progress bar above the footer.
-* ckPool provides a log file `/data/www/ckpool.log` with pool data, events and system health.
