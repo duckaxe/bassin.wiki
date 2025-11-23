@@ -8,9 +8,10 @@ Bitcoin Node fully synced and running.
 Point your miner to:
   * Host: `umbrel` or `umbrel.local` or `umbrelIP` _(depends on your network settings)_
   * Port: `3456`
-  * User: `btcaddress.worker` (~~Taproot~~)
+  * User: `user.worker`
   * Password: `x`
 
+Use a standard 42-character BTC address for user.
 
 ### Does Bassin have an umbrelOS widget?
 
