@@ -69,12 +69,6 @@ Although Bassin does not provide a database, live data for the hashrate chart is
 The Umbrel community version is no longer under development. Please get the app from the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
 
 
-### Are donations welcome?
-
-* `bc1q8w3sx9zlyytlhrj37h7xhgdzemnw0zj5maway4`
-* [+wonderfulspring37](https://paynym.rs/+wonderfulspring37)
-
-
 ### What does Bassin mean?
 
 > A "bassin de nage" is a purpose-built swimming pool for lap swimming.
