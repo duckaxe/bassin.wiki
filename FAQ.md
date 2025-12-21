@@ -11,8 +11,6 @@ Point your miner to:
   * User: `user.worker`
   * Password: `x`
 
-Use a standard 42-character BTC address for user.
-
 ### Does Bassin have an umbrelOS widget?
 
 Of course. Activate the widget on your umbrelOS dashboard.
