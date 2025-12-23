@@ -62,6 +62,11 @@ The installed ckPool instance performs all measurements and calculations receive
 Although Bassin does not provide a database, live data for the hashrate chart is not stored permanently. Rather, it is only collected and displayed when the browser tab is active. To save memory, the browser stops collecting data as soon as the tab becomes inactive.
 
 
+### What is the difference between `Best` and `Best Ever`?
+
+ckPool resets the `Best` value as soon as a block is found.
+
+
 ### What about the community version?
 
 The Umbrel community version is no longer under development. Please get the app from the [Umbrel App Store](https://apps.umbrel.com/app/bassin).
